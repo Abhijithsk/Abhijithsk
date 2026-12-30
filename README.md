@@ -19,7 +19,7 @@ I build and deploy end-to-end AI systems — from fine-tuning large language mod
 - 🔬 **Published researcher** — CNN-Based Dorsal Hand Vein Authentication, IJARCCE (Impact Factor 8.471)
 - 🤗 **Published LLM** — Fine-tuned Mistral-7B on medical Q&A using QLoRA (98.9% token accuracy)
 - 🏆 **District-Level Winner** — AI Quiz for Learners, Govt. of Kerala (Generative AI, Jan 2026)
-- 💼 **Currently:** Machine Learning Intern @ Unified Mentor Pvt. Ltd.
+- 💼 **Currently:** Data Science and Analytics Trainee @ ICT Academy Kerala Technopark Trivandrum
 - 📍 Kottarakkara, Kerala, India
 
 ---
